@@ -22,6 +22,7 @@ Start time: 0800
 
 **Topic: ??**
 
+---
 
 End time: 1630
 
@@ -37,3 +38,10 @@ Start time: 0800
 
 
 End time: 1630
+
+---
+
+## Requests from Other WGs
+
+* CSS (meets 14/15, contact @frivoal, @fantasai)
+* WebPayments (meets 11/12, contact ij@w3.org)
