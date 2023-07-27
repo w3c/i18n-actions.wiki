@@ -41,6 +41,15 @@ End time: 1630
 
 ---
 
+_The I18N WG will not be meeting formally on Thursday and Friday, but this section tracks our group's visits to other WGs on those days. Specific [calendar](https://www.w3.org/groups/wg/i18n-core/calendar/) entries will also be created._
+
+### Thursday 14 September
+
+
+### Friday 15 September
+
+---
+
 ## Requests from Other WGs
 
 * CSS (meets 14/15, contact frivoal, fantasai)
