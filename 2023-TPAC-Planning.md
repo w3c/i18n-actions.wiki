@@ -39,8 +39,9 @@ Start time: 0800
 **Topic: Review Monday's Meeting and Actions for today**
 
 **Topic: Joint meeting with APA**
-* Time: 11:00
-* Status: tentative
+* Time: 11:30-12:00
+* Status: Confirmed (in a tentative way)
+* Location: APA's room
 
 **Topic: ??**
 
