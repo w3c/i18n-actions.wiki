@@ -61,7 +61,12 @@ _The I18N WG will not be meeting formally on Thursday and Friday, but this secti
 ## Requests from Other WGs
 
 * CSS (meets 14/15, contact frivoal, fantasai)
+
 * WebPayments (meets 11/12, contact Ian Jacobs)
+
+* APA (meets 11/12, contact Matthew Atkinson, Janina)
+
+* Webapps (contact Marcos, Leonie; we contacted them)
 
 ---
 
