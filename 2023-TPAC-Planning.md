@@ -21,8 +21,8 @@ Start time: 0800
 **Topic: Action Item and Radar Review**
 
 **Topic: Joint meeting with Webapps**
-* Time: 1300?
-* Status: Tentative
+* Time: 1430
+* Status: Confirmed (tentatively)
 
 **Topic: ??**
 
