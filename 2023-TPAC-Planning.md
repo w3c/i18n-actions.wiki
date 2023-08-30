@@ -54,6 +54,8 @@ _The I18N WG will not be meeting formally on Thursday and Friday, but this secti
 
 ### Thursday 14 September
 
+1130: **_Joint meeting with CSS_**
+* [CSS schedule and details](https://wiki.csswg.org/planning/tpac-2023)
 
 ### Friday 15 September
 
