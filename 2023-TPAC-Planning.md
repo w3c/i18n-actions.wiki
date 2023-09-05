@@ -40,8 +40,8 @@ Start time: 0800
 
 **Topic: Joint meeting with RDF-star**
 * Time: 9:00-10:00
-* Status: Tentative
-* Location: RDF's room
+* Status: Confirmed
+* Location: RDF's room (Arenal, Level 1)
 
 **Topic: Joint meeting with APA**
 * Time: 11:30-12:00
