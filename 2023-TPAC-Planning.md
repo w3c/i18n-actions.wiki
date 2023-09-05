@@ -38,6 +38,11 @@ Start time: 0800
 
 **Topic: Review Monday's Meeting and Actions for today**
 
+**Topic: Joint meeting with RDF\* **
+* Time: 9:00-10:00
+* Status: Tentative
+* Location: RDF's room
+
 **Topic: Joint meeting with APA**
 * Time: 11:30-12:00
 * Status: Confirmed (in a tentative way)
