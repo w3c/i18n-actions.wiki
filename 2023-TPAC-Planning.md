@@ -32,7 +32,7 @@ End time: 1630
 
 ### Tuesday 12 September
 
-Start time: 0930
+Start time: 0900
 
 **Topic: Agenda**
 
@@ -52,6 +52,14 @@ Start time: 0930
 
 
 End time: 1630
+
+---
+
+### Wednesday 13 September
+
+**Breakout**
+
+**DOM Localization**
 
 ---
 
