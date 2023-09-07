@@ -14,7 +14,7 @@ This meeting will be **_hybrid_** in-person and dial-in.
 
 ### Monday 11 September
 
-Start time: 0800
+Start time: 0900
 
 **Topic: Agenda**
 
