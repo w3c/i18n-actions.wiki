@@ -16,7 +16,13 @@ This meeting will be **_hybrid_** in-person and dial-in.
 
 Start time: 0930
 
+**Topic: Meet and Greet**
+
+_Refreshing acquaintances and meeting new friends. Setting ground rules._
+
 **Topic: Agenda**
+
+* One request from Henri Sivonen about [Action #9](https://github.com/w3c/i18n-actions/issues/9)
 
 **Topic: Action Item and Radar Review**
 
