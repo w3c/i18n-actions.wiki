@@ -10,6 +10,10 @@ This meeting will be **_hybrid_** in-person and dial-in.
 * Monday's meeting link is [here](https://www.w3.org/events/meetings/a0469f1a-f51a-493f-bafe-ab336e4ab23a/)
 * Tuesday's meeting link is [here](https://www.w3.org/events/meetings/1969f2ec-0862-412e-9a9b-1b81858028fb/)
 
+## Location
+
+We are located in the room "Bambú", located on the main level (but slightly down) to the rear of the hotel. Walk past the "Tech Room" and you'll find us!
+
 ## Calendar
 
 ### Monday 11 September
