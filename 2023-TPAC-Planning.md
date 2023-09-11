@@ -59,9 +59,11 @@ Start time: 0930
 **Topic: Review Monday's Meeting and Actions for today**
 
 **Topic: Joint meeting with RDF-star**
-* Time: 9:00-10:00
+* Time: 9:30-10:30
 * Status: Confirmed
 * Location: RDF's room (Arenal, Level 1)
+
+---
 
 **Topic: Joint meeting with APA**
 * Time: 11:30-12:00
