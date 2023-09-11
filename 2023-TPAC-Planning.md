@@ -39,7 +39,10 @@ _Refreshing acquaintances and meeting new friends. Setting ground rules._
 
 **Topic: Joint meeting with Webapps**
 * Time: 1430
-* Status: Confirmed (tentatively)
+* Status: Confirmed
+* Location: Nervion I, Level -1
+
+**_I18N will not be on our own call again until 1530-ish local time_**
 
 **Topic: ??**
 
