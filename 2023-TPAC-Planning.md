@@ -31,6 +31,9 @@ _Refreshing acquaintances and meeting new friends. Setting ground rules._
 * For _@annevk_ quick-and-dirty review of https://github.com/whatwg/url/issues/703
 * Decide on lunch break times for both days (so we can communicate with others)
 
+* Review CSS issues
+* Review WCAG Response [2608](https://github.com/w3c/wcag/issues/2680)
+
 
 **Topic: Action Item and Radar Review**
 
