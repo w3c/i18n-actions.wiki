@@ -29,6 +29,7 @@ _Refreshing acquaintances and meeting new friends. Setting ground rules._
 * _Henri Sivonen_ asked about [Action #9](https://github.com/w3c/i18n-actions/issues/9)
 * _Addison_ notes on-going discussion of lang/dir in [VCDM issue 1264](https://github.com/w3c/vc-data-model/issues/1264#issuecomment-1713139492) and the need to discuss lang/dir and L10N of JSON formats in general
 * For _@annevk_ quick-and-dirty review of https://github.com/whatwg/url/issues/703
+* Decide on lunch break times for both days (so we can communicate with others)
 
 
 **Topic: Action Item and Radar Review**
