@@ -45,7 +45,7 @@ End time: 1630
 
 ### Tuesday 12 September
 
-Start time: 0900
+Start time: 0930
 
 **Topic: Agenda**
 
