@@ -42,7 +42,7 @@ _Refreshing acquaintances and meeting new friends. Setting ground rules._
 * Status: Confirmed
 * Location: Nervion I, Level -1
 
-**_I18N will not be on our own call again until 1530-ish local time_**
+**_I18N restarting at 1545/1600_**
 
 **Topic: ??**
 
