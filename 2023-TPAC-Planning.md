@@ -115,9 +115,9 @@ _The I18N WG will not be meeting formally on Thursday and Friday, but this secti
 
 ## Proposed CSS Joint Agenda
 
-* *Status of logical properties*
+* *Status of logical properties* (https://github.com/w3c/csswg-drafts/issues/1282)
  *  _We [actioned](https://github.com/w3c/i18n-actions/issues/11) @frivoal with triaging all CSS properties for which are logical, physical, or n/a. How is that going?_
-  * _What progress has been made? What do you need from I18N?_
+ * _What progress has been made? What do you need from I18N?_
 
 * Font Fallback and Generics
     https://github.com/w3c/i18n-activity/issues/1432
