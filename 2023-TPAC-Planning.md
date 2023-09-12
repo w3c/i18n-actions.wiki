@@ -54,11 +54,13 @@ End time: 1630
 
 Start time: 0930
 
+_We start in Bambu at 930_
+
 **Topic: Joint meeting with RDF-star**
-* Time: 9:30-10:30
+* Time: **_10:30_**
 * Status: Confirmed
 * Location: RDF's room (Arenal, Level 1)
-* **_Note: their chair confirmed 10:30 for this meeting late last night. I'm trying urgently to confirm if this is a typo._**
+
 
 **Topic: Agenda**
 
