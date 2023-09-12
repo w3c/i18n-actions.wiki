@@ -131,7 +131,7 @@ _The I18N WG will not be meeting formally on Thursday and Friday, but this secti
 >_We are satisfied by the fix for this, but it hasn't reached the spec yet._
 >_**NO** need to discuss unless there is some blockage._
 
-* ** It should be possible to slant glyphs to the left for italics/oblique** 
+* **It should be possible to slant glyphs to the left for italics/oblique** 
 > https://github.com/w3c/csswg-drafts/issues/8914
 
 
