@@ -115,19 +115,17 @@ _The I18N WG will not be meeting formally on Thursday and Friday, but this secti
 
 ## Proposed CSS Joint Agenda
 
-* *Status of logical properties* (https://github.com/w3c/csswg-drafts/issues/1282)
- *  _We [actioned](https://github.com/w3c/i18n-actions/issues/11) @frivoal with triaging all CSS properties for which are logical, physical, or n/a. How is that going?_
- * _What progress has been made? What do you need from I18N?_
+* **Status of logical properties** aka 'Flow-relative syntax for 'margin'-like shorthands' (https://github.com/w3c/csswg-drafts/issues/1282)
+>_We [actioned](https://github.com/w3c/i18n-actions/issues/11) @frivoal with triaging all CSS properties for which are logical, physical, or n/a. How is that going?_
+>_What progress has been made? What do you need from I18N?_
 
-* Font Fallback and Generics
+* **Font Fallback and Generics**
     https://github.com/w3c/i18n-activity/issues/1432
     aka https://github.com/w3c/csswg-drafts/issues/6770
     https://www.w3.org/International/articles/typography/fontstyles.en
+    https://github.com/w3c/i18n-actions/issues/10
 
-* Flow-relative syntax for 'margin'-like shorthands
-    https://github.com/w3c/csswg-drafts/issues/1282
-
-* Custom property namespacing
+* **Custom property namespacing**
     https://github.com/w3c/i18n-activity/issues/1487
     aka https://github.com/w3c/csswg-drafts/issues/7129
 
