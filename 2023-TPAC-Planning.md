@@ -131,4 +131,8 @@ _The I18N WG will not be meeting formally on Thursday and Friday, but this secti
 >_We are satisfied by the fix for this, but it hasn't reached the spec yet._
 >_**NO** need to discuss unless there is some blockage._
 
-* line-breaking in Korean
+
+---
+If there is time:
+
+* **Ready-made Counter Styles**: status?
