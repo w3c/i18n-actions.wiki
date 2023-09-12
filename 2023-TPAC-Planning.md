@@ -73,7 +73,7 @@ _We start in Bambu at 930_
 **Topic: Joint meeting with APA**
 * Time: 11:30-12:00
 * Status: Confirmed (in a tentative way)
-* Location: APA's room
+* Location: APA's room (Utrera, 1st floor)
 
 **Topic: ??**
 
