@@ -120,16 +120,19 @@ _The I18N WG will not be meeting formally on Thursday and Friday, but this secti
 >_What progress has been made? What do you need from I18N?_
 
 * **Font Fallback and Generics**
-    https://github.com/w3c/i18n-activity/issues/1432
-    aka https://github.com/w3c/csswg-drafts/issues/6770
-    https://www.w3.org/International/articles/typography/fontstyles.en
-    https://github.com/w3c/i18n-actions/issues/10
+>    https://github.com/w3c/i18n-activity/issues/1432
+>    aka https://github.com/w3c/csswg-drafts/issues/6770
+>    https://www.w3.org/International/articles/typography/fontstyles.en
+>    https://github.com/w3c/i18n-actions/issues/10
 
 * **Custom property namespacing**
-    https://github.com/w3c/i18n-activity/issues/1487
-    aka https://github.com/w3c/csswg-drafts/issues/7129
+>  https://github.com/w3c/i18n-activity/issues/1487
+>    aka https://github.com/w3c/csswg-drafts/issues/7129
 >_We are satisfied by the fix for this, but it hasn't reached the spec yet._
 >_**NO** need to discuss unless there is some blockage._
+
+* ** It should be possible to slant glyphs to the left for italics/oblique** 
+> https://github.com/w3c/csswg-drafts/issues/8914
 
 
 ---
