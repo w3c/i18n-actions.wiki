@@ -128,6 +128,9 @@ _The I18N WG will not be meeting formally on Thursday and Friday, but this secti
 >    https://www.w3.org/International/articles/typography/fontstyles.en
 >    https://github.com/w3c/i18n-actions/issues/10
 
+* **Status of `text-stroke`** https://github.com/w3c/alreq/issues/220
+> Note that this is an I18N Gap Analysis issue
+
 
 
 
