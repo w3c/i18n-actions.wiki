@@ -139,3 +139,5 @@ _The I18N WG will not be meeting formally on Thursday and Friday, but this secti
 If there is time:
 
 * **Ready-made Counter Styles**: status?
+* **Cursive==Kaiti?**: https://github.com/w3c/csswg-drafts/issues/4606
+* **User installed fonts**: https://github.com/w3c/csswg-drafts/issues/5421
