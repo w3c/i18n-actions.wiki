@@ -59,7 +59,7 @@ _We start in Bambu at 930_
 **Topic: Joint meeting with RDF-star**
 * Time: **_10:30_**
 * Status: Confirmed
-* Location: RDF's room (Arenal, Level 1)
+* Location: RDF's room (Arenal, Level -1)
 
 
 **Topic: Agenda**
