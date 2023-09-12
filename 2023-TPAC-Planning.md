@@ -129,6 +129,8 @@ _The I18N WG will not be meeting formally on Thursday and Friday, but this secti
 >    https://github.com/w3c/i18n-actions/issues/10
 
 * **Status of `text-stroke`** https://github.com/w3c/alreq/issues/220
+> _The issue here is that text-stroke cuts some joining glyphs apart, such as in_
+> _Devanagari or Arabic scripts._
 > Note that this is an I18N Gap Analysis issue
 
 
