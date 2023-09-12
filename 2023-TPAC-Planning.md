@@ -128,5 +128,7 @@ _The I18N WG will not be meeting formally on Thursday and Friday, but this secti
 * **Custom property namespacing**
     https://github.com/w3c/i18n-activity/issues/1487
     aka https://github.com/w3c/csswg-drafts/issues/7129
+>_We are satisfied by the fix for this, but it hasn't reached the spec yet._
+>_**NO** need to discuss unless there is some blockage._
 
 * line-breaking in Korean
