@@ -119,20 +119,17 @@ _The I18N WG will not be meeting formally on Thursday and Friday, but this secti
 >_We [actioned](https://github.com/w3c/i18n-actions/issues/11) @frivoal with triaging all CSS properties for which are logical, physical, or n/a. How is that going?_
 >_What progress has been made? What do you need from I18N?_
 
+* **It should be possible to slant glyphs to the left for italics/oblique** 
+> https://github.com/w3c/csswg-drafts/issues/8914
+
 * **Font Fallback and Generics**
 >    https://github.com/w3c/i18n-activity/issues/1432
 >    aka https://github.com/w3c/csswg-drafts/issues/6770
 >    https://www.w3.org/International/articles/typography/fontstyles.en
 >    https://github.com/w3c/i18n-actions/issues/10
 
-* **Custom property namespacing**
->  https://github.com/w3c/i18n-activity/issues/1487
->    aka https://github.com/w3c/csswg-drafts/issues/7129
->_We are satisfied by the fix for this, but it hasn't reached the spec yet._
->_**NO** need to discuss unless there is some blockage._
 
-* **It should be possible to slant glyphs to the left for italics/oblique** 
-> https://github.com/w3c/csswg-drafts/issues/8914
+
 
 
 ---
@@ -141,3 +138,9 @@ If there is time:
 * **Ready-made Counter Styles**: status?
 * **Cursive==Kaiti?**: https://github.com/w3c/csswg-drafts/issues/4606
 * **User installed fonts**: https://github.com/w3c/csswg-drafts/issues/5421
+
+* **Custom property namespacing**
+>  https://github.com/w3c/i18n-activity/issues/1487
+>    aka https://github.com/w3c/csswg-drafts/issues/7129
+>_We are satisfied by the fix for this, but it hasn't reached the spec yet._
+>_**NO** need to discuss unless there is some blockage._
